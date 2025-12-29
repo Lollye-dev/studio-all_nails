@@ -1,0 +1,20 @@
+.description {
+    padding: 0 1.5rem;
+}
+
+.photos {
+    grid-template-columns: 1fr;
+    padding: 2rem 1.5rem 4rem;
+}
+
+.photos img {
+    width: clamp(14rem, 25vw, 85%);
+}
+
+.photos img:hover {
+    transform: none;
+}
+
+.prices {
+  max-width: 70%;
+}
